@@ -1,0 +1,8 @@
+com/example/KMeans.class
+com/example/App.class
+com/example/App$CountMapper.class
+com/example/App$CountReducer.class
+com/example/KMeans$LabelMapper.class
+com/example/KMeans$SumCombiner.class
+com/example/KMeans$CenterReducer.class
+com/example/KMeans$AssignMapper.class
