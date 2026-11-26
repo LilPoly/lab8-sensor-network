@@ -1,0 +1,5 @@
+http://site.com/page1|iot,sensors|Датчик температури передає дані через мережу
+http://site.com/page2|iot,mqtt|Протокол MQTT передає повідомлення між пристроями
+http://site.com/page3|bigdata,hadoop|Hadoop обробляє великі дані на кластері
+http://site.com/page4|bigdata,spark|Spark обробляє дані в памяті кластера
+http://site.com/page5|sensors,arduino|Arduino зчитує датчик відстані

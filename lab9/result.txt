@@ -1,0 +1,96 @@
+26/11/26 18:26:00 INFO SparkContext: Running Spark version 3.5.1
+26/11/26 18:26:00 INFO SparkContext: OS info Linux, 6.8.0-1070-azure, amd64
+26/11/26 18:26:00 INFO SparkContext: Java version 11.0.22
+26/11/26 18:26:00 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/11/26 18:26:00 INFO ResourceUtils: ==============================================================
+26/11/26 18:26:00 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/11/26 18:26:00 INFO ResourceUtils: ==============================================================
+26/11/26 18:26:00 INFO SparkContext: Submitted application: lab9
+26/11/26 18:26:00 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/11/26 18:26:00 INFO ResourceProfile: Limiting resource is cpu
+26/11/26 18:26:00 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/11/26 18:26:00 INFO SecurityManager: Changing view acls to: root
+26/11/26 18:26:00 INFO SecurityManager: Changing modify acls to: root
+26/11/26 18:26:00 INFO SecurityManager: Changing view acls groups to: 
+26/11/26 18:26:00 INFO SecurityManager: Changing modify acls groups to: 
+26/11/26 18:26:00 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/11/26 18:26:01 INFO Utils: Successfully started service 'sparkDriver' on port 40223.
+26/11/26 18:26:01 INFO SparkEnv: Registering MapOutputTracker
+26/11/26 18:26:01 INFO SparkEnv: Registering BlockManagerMaster
+26/11/26 18:26:01 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/11/26 18:26:01 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/11/26 18:26:01 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/11/26 18:26:01 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-3b27cba5-50e0-4a16-a15b-b8a7562eb530
+26/11/26 18:26:01 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+26/11/26 18:26:01 INFO SparkEnv: Registering OutputCommitCoordinator
+26/11/26 18:26:01 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/11/26 18:26:01 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/11/26 18:26:01 INFO SparkContext: Added JAR file:/work/target/lab9-1.0.jar at spark://e7295cfd6d4a:40223/jars/lab9-1.0.jar with timestamp 1795717560471
+26/11/26 18:26:01 INFO Executor: Starting executor ID driver on host e7295cfd6d4a
+26/11/26 18:26:01 INFO Executor: OS info Linux, 6.8.0-1070-azure, amd64
+26/11/26 18:26:01 INFO Executor: Java version 11.0.22
+26/11/26 18:26:01 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/11/26 18:26:01 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@7d70638 for default.
+26/11/26 18:26:01 INFO Executor: Fetching spark://e7295cfd6d4a:40223/jars/lab9-1.0.jar with timestamp 1795717560471
+26/11/26 18:26:02 INFO TransportClientFactory: Successfully created connection to e7295cfd6d4a/172.17.0.2:40223 after 43 ms (0 ms spent in bootstraps)
+26/11/26 18:26:02 INFO Utils: Fetching spark://e7295cfd6d4a:40223/jars/lab9-1.0.jar to /tmp/spark-45be8b3d-c50c-4205-be69-01f7dee5cb13/userFiles-6cb7533a-6d3d-4632-9e14-f4b7543a03f0/fetchFileTemp17323850817344770780.tmp
+26/11/26 18:26:02 INFO Executor: Adding file:/tmp/spark-45be8b3d-c50c-4205-be69-01f7dee5cb13/userFiles-6cb7533a-6d3d-4632-9e14-f4b7543a03f0/lab9-1.0.jar to class loader default
+26/11/26 18:26:02 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 33647.
+26/11/26 18:26:02 INFO NettyBlockTransferService: Server created on e7295cfd6d4a:33647
+26/11/26 18:26:02 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/11/26 18:26:02 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, e7295cfd6d4a, 33647, None)
+26/11/26 18:26:02 INFO BlockManagerMasterEndpoint: Registering block manager e7295cfd6d4a:33647 with 434.4 MiB RAM, BlockManagerId(driver, e7295cfd6d4a, 33647, None)
+26/11/26 18:26:02 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, e7295cfd6d4a, 33647, None)
+26/11/26 18:26:02 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, e7295cfd6d4a, 33647, None)
+=== Завдання 1: індекс слів ===
+arduino -> [http://site.com/page5]
+hadoop -> [http://site.com/page3]
+mqtt -> [http://site.com/page2]
+spark -> [http://site.com/page4]
+в -> [http://site.com/page4]
+великі -> [http://site.com/page3]
+відстані -> [http://site.com/page5]
+дані -> [http://site.com/page1, http://site.com/page3, http://site.com/page4]
+датчик -> [http://site.com/page1, http://site.com/page5]
+зчитує -> [http://site.com/page5]
+кластера -> [http://site.com/page4]
+кластері -> [http://site.com/page3]
+мережу -> [http://site.com/page1]
+між -> [http://site.com/page2]
+на -> [http://site.com/page3]
+обробляє -> [http://site.com/page3, http://site.com/page4]
+памяті -> [http://site.com/page4]
+передає -> [http://site.com/page1, http://site.com/page2]
+повідомлення -> [http://site.com/page2]
+пристроями -> [http://site.com/page2]
+протокол -> [http://site.com/page2]
+температури -> [http://site.com/page1]
+через -> [http://site.com/page1]
+=== Завдання 2: таблиця metadata_links ===
++--------+---------------------+
+|metadata|link                 |
++--------+---------------------+
+|arduino |http://site.com/page5|
+|bigdata |http://site.com/page3|
+|bigdata |http://site.com/page4|
+|hadoop  |http://site.com/page3|
+|iot     |http://site.com/page1|
+|iot     |http://site.com/page2|
+|mqtt    |http://site.com/page2|
+|sensors |http://site.com/page1|
+|sensors |http://site.com/page5|
+|spark   |http://site.com/page4|
++--------+---------------------+
+
+=== Завдання 3: пошук слова "дані" ===
+http://site.com/page1
+http://site.com/page3
+http://site.com/page4
+=== Завдання 4: пошук за метаданими "iot" ===
++--------+---------------------+
+|metadata|link                 |
++--------+---------------------+
+|iot     |http://site.com/page1|
+|iot     |http://site.com/page2|
++--------+---------------------+
+
